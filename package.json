@@ -1,6 +1,6 @@
 {
   "name": "Tuplus",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turtle Plus - A collection of utility functions for better turtle operations.",
   "dependencies": [
     "SeveningCC/ioutils"
