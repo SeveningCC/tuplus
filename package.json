@@ -5,7 +5,7 @@
   "dependencies": [
     "SeveningCC/ioutils@1.0.0"
   ],
-  "files": [
+  "bin": [
     "tuplus.lua"
   ]
 }
